@@ -1,0 +1,21 @@
+[
+  {"id":"ai-douyin-main","business_id":"ai_media","platform":"douyin","handle":"抖音主号","remote_id":null,"driver":"browser","status":"needs_login","login_required":true,"chrome_profile":null,"cdp_port":9341},
+  {"id":"ai-bilibili-main","business_id":"ai_media","platform":"bilibili","handle":"B站主号","remote_id":null,"driver":"browser","status":"needs_login","login_required":true,"chrome_profile":null,"cdp_port":9342},
+  {"id":"ai-xhs-main","business_id":"ai_media","platform":"xhs","handle":"小红书主号","remote_id":null,"driver":"browser","status":"needs_login","login_required":true,"chrome_profile":null,"cdp_port":9343},
+  {"id":"ai-channels-main","business_id":"ai_media","platform":"channels","handle":"视频号主号","remote_id":null,"driver":"browser","status":"needs_login","login_required":true,"chrome_profile":null,"cdp_port":9344},
+  {"id":"ai-wechat-main","business_id":"ai_media","platform":"wechat_mp","handle":"公众号主号","remote_id":null,"driver":"browser","status":"needs_login","login_required":true,"chrome_profile":null,"cdp_port":9345},
+  {"id":"ai-zhihu-main","business_id":"ai_media","platform":"zhihu","handle":"知乎主号","remote_id":null,"driver":"browser","status":"needs_login","login_required":true,"chrome_profile":null,"cdp_port":9346},
+  {"id":"ai-csdn-main","business_id":"ai_media","platform":"csdn","handle":"CSDN 主号","remote_id":null,"driver":"browser","status":"needs_login","login_required":true,"chrome_profile":null,"cdp_port":9370},
+  {"id":"ai-youtube-main","business_id":"ai_media","platform":"youtube","handle":"自媒体 YouTube","remote_id":null,"driver":"browser","status":"not_connected","login_required":false,"chrome_profile":null,"cdp_port":9361},
+  {"id":"ai-x-main","business_id":"ai_media","platform":"x","handle":"自媒体 X","remote_id":null,"driver":"browser","status":"not_connected","login_required":false,"chrome_profile":null,"cdp_port":9362},
+  {"id":"ai-facebook-main","business_id":"ai_media","platform":"facebook","handle":"自媒体 Facebook","remote_id":null,"driver":"api","credential_ref":"pubhub-meta/ai-facebook-main","status":"needs_reauth","login_required":false,"chrome_profile":null,"cdp_port":null},
+  {"id":"ai-instagram-main","business_id":"ai_media","platform":"instagram","handle":"自媒体 Instagram","remote_id":null,"driver":"browser","status":"not_connected","login_required":false,"chrome_profile":null,"cdp_port":9364},
+  {"id":"trade-youtube-main","business_id":"trade","platform":"youtube","handle":"海外 YouTube 频道","remote_id":null,"driver":"api","credential_ref":"pubhub-youtube/trade-youtube-main","status":"needs_reauth","login_required":false,"chrome_profile":null,"cdp_port":null},
+  {"id":"trade-facebook-main","business_id":"trade","platform":"facebook","handle":"海外 Facebook 主页","remote_id":null,"driver":"api","credential_ref":"pubhub-meta/trade-facebook-main","status":"needs_reauth","login_required":false,"chrome_profile":null,"cdp_port":null},
+  {"id":"trade-instagram-main","business_id":"trade","platform":"instagram","handle":"海外 Instagram 主号","remote_id":null,"driver":"api","credential_ref":"pubhub-meta/trade-instagram-main","status":"needs_reauth","login_required":false,"chrome_profile":null,"cdp_port":null},
+  {"id":"trade-tiktok-main","business_id":"trade","platform":"tiktok","handle":"海外 TikTok 主号","remote_id":null,"driver":"browser","status":"needs_login","login_required":true,"chrome_profile":null,"cdp_port":9351},
+  {"id":"trade-linkedin-main","business_id":"trade","platform":"linkedin","handle":"海外 LinkedIn 主号","remote_id":null,"driver":"browser","status":"needs_login","login_required":true,"chrome_profile":null,"cdp_port":9352},
+  {"id":"trade-threads-main","business_id":"trade","platform":"threads","handle":"海外 Threads 主号","remote_id":null,"driver":"browser","status":"needs_login","login_required":true,"chrome_profile":null,"cdp_port":9353},
+  {"id":"trade-pinterest-main","business_id":"trade","platform":"pinterest","handle":"海外 Pinterest 主号","remote_id":null,"driver":"browser","status":"needs_login","login_required":true,"chrome_profile":null,"cdp_port":9354},
+  {"id":"drama-facebook-main","business_id":"drama","platform":"facebook","handle":"独立频道主页","remote_id":null,"driver":"api","status":"not_connected","login_required":false,"chrome_profile":null,"cdp_port":null}
+]

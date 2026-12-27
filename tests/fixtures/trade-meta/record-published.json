@@ -1,0 +1,22 @@
+{
+  "approval": "FIXTURE-ONLY",
+  "preview": {
+    "content_id": "FIXTURE-TRADE-001",
+    "caption": "脱敏测试视频",
+    "video": "/fixtures/不存在的脱敏视频.mp4",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "spec": {"width": 1080, "height": 1920, "fps": 30, "duration": 12, "size": 1234}
+  },
+  "instagram": {
+    "state": "published",
+    "media_id": "fixture-ig-001",
+    "remote": {
+      "id": "fixture-ig-001",
+      "permalink": "https://example.invalid/fixture-ig-001",
+      "timestamp": "2026-01-02T03:04:05.000Z"
+    }
+  },
+  "facebook": {
+    "state": "skipped"
+  }
+}

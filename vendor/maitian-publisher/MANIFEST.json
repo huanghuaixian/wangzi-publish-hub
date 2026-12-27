@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/CzzzzzzJ/mdldm-maitian-publisher",
+  "copied_at": "2026-11-25",
+  "files": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "lib/bundle.js": "af6274e80300995f8fdc66cddf5d6e2dd6f05720f64d1811197933f31c881ed0",
+    "lib/cdp.js": "4d8637d499c5c4c9fb6e4ee018c778c6e01a7e04eeda5e9193a0ceac226a6c69",
+    "lib/platforms/bilibili.js": "3ed7d61148898661275bdd7cd073212ed0109f57340a768ed6ae9076430a43be",
+    "lib/platforms/channels.js": "ba8d656ecca7b4ec90dc9569a23a21d6e30f5a69599ffab9efaac76dbaf5d7f1",
+    "lib/platforms/common.js": "04c63a94d3d7e1cd23ca02e115c7d8641760de73d5a76abbee2b54327da57630",
+    "lib/platforms/douyin.js": "4791f4e7e211aa022f9c1030046edb0a55b8a01e212e2e1181a2f6f9ed844373",
+    "lib/platforms/xhs.js": "41a53c86075c7c53add934c767d890b8e6d9eefed0042851959e23aa57d66c9e",
+    "lib/platforms/youtube.js": "d2fcee4a219273768b87cf9cfcd85b7ce980e8d9ae415dcbdcb905c34229f530",
+    "lib/platforms/x.js": "278221b2b8493834fe66f98aa275d2c41724028b781abcb274fe65c5e918e89c",
+    "lib/platforms/instagram.js": "a6407d12e155f7ecd33e0f6f33c5cfc8b748bb0289171e89c5eaab0cb856e764"
+  }
+}

@@ -1,0 +1,8 @@
+import { useEffect, useState } from 'react';
+export function Modal({ open, onClose, title, description, children }: any) {
+ useEffect(() => { if (!open) return; const onKey = (event: KeyboardEvent) => { if (event.key === 'Escape') onClose(); }; window.addEventListener('keydown', onKey); return () => window.removeEventListener('keydown', onKey); }, [open, onClose]);
+ if (!open) return null;
+ return <div className="pubhub-modal-backdrop" onClick={onClose}><div className="pubhub-modal" role="dialog" aria-modal="true" aria-label={title} onClick={event => event.stopPropagation()}><div className="pubhub-card-title">{title}<button className="pubhub-icon-button" onClick={onClose} aria-label="关闭">×</button></div>{description && <p>{description}</p>}{children}</div></div>;
+}
+export function ConfirmModal({ onConfirm, confirmText = '确认', cancelText = '取消', ...props }: any) { return <Modal {...props}><div className="pubhub-modal-actions"><button onClick={props.onClose}>{cancelText}</button><button className="primary" onClick={onConfirm}>{confirmText}</button></div></Modal>; }
+export function InputModal({ onConfirm, confirmText = '确认', cancelText = '取消', initialValue = '', ...props }: any) { const [value, setValue] = useState(initialValue); useEffect(() => { if (props.open) setValue(initialValue); }, [props.open, initialValue]); return <Modal {...props}><input value={value} onChange={event => setValue(event.target.value)} /><div className="pubhub-modal-actions"><button onClick={props.onClose}>{cancelText}</button><button className="primary" onClick={() => onConfirm(value)}>{confirmText}</button></div></Modal>; }

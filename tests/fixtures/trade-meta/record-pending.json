@@ -1,0 +1,6 @@
+{
+  "approval": "fixture-pending",
+  "preview": { "content_id": "FIXTURE-PENDING-001", "video": "/tmp/fixture/check.mp4", "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc", "caption": "fixture" },
+  "facebook": { "state": "pending" },
+  "instagram": { "state": "pending" }
+}

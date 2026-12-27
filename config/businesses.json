@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ai_media",
+    "name": "自媒体",
+    "color": "#7b5cff",
+    "content_rule": "中文内容按账号规则人工审核",
+    "review_requirement": "人工审核"
+  },
+  {
+    "id": "trade",
+    "name": "出海业务",
+    "color": "#1f7ae0",
+    "content_rule": "仅限出海 B2B / 海外业务内容，拒绝黑名单素材哈希",
+    "review_requirement": "英文合规复核 + 人工审核",
+    "link_domains": ["example.com"]
+  },
+  {
+    "id": "drama",
+    "name": "独立频道",
+    "color": "#e8743b",
+    "content_rule": "独立频道素材入库即登记全局黑名单，防止串号误发",
+    "review_requirement": "人工审核"
+  }
+]

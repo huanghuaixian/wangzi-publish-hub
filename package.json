@@ -1,0 +1,38 @@
+{
+  "name": "publish-hub",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "start": "node server/app.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node server/cli.mjs demo",
+    "accounts:init": "node server/accounts-init.mjs",
+    "credential:meta": "node scripts/credential-meta.mjs",
+    "scan": "node server/cli.mjs scan",
+    "import": "node server/cli.mjs import",
+    "service": "node scripts/service.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.3.8",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {},
+  "license": "Apache-2.0",
+  "description": "Local-first multi-business, multi-platform content publishing, scheduling, asset archive, and analytics workbench.",
+  "keywords": [
+    "publish-hub",
+    "content-publishing",
+    "creator-workbench",
+    "cdp",
+    "sqlite",
+    "react"
+  ]
+}
